@@ -31,7 +31,7 @@ MB Servidor todo en uno.
 MD Servidor Compartido.
 ![](https://www.noticias3d.com/imagenes/noticias/200811/image.php.jpg)
 
-Procesador: Se elegirá ya sea entre un Intel o un AMD, de un solo núcleo o núcleo doble etc. Normalmente para servidores se llegan a utilizar los Intel Xeon o los AMD Optreon que son los más comerciables. 
+* Procesador: Se elegirá ya sea entre un Intel o un AMD, de un solo núcleo o núcleo doble etc. Normalmente para servidores se llegan a utilizar los Intel Xeon o los AMD Optreon que son los más comerciables. 
 ![](http://cpuboss.com/compare-img/cpus/-9223372036854754683/-9223372036822994942)
 
 Aunque si queremos lo más actual en tecnología podemos utilizar los Intel Core i7 7700K por el otro lado los AMD Ryzen 1700X, ambos procesadores tienen 8 núcleos físicos y 16 hilos. 
