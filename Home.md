@@ -19,6 +19,4 @@ Existen dos Clasificaciones de Servidores:
 * Servidor DNS: Permite intercambiar las direcciones IP por nombres de dominio los cuales los equipos de una red acceden.
 * Servidor DHCP: Este dispone de un rango de direcciones el cual va asignando automáticamente los parámetros de configuración IP a las maquinas cliente cuando estas realizan una solicitud.
 * Servidor FTP: Su función es permitir el intercambio de ficheros entre equipos, normalmente su aplicación va muy ligada a los Servidores WEB.
-*  
-
 
