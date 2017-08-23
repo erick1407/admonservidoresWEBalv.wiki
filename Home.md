@@ -20,3 +20,23 @@ Existen dos Clasificaciones de Servidores:
 * Servidor DHCP: Este dispone de un rango de direcciones el cual va asignando automáticamente los parámetros de configuración IP a las maquinas cliente cuando estas realizan una solicitud.
 * Servidor FTP: Su función es permitir el intercambio de ficheros entre equipos, normalmente su aplicación va muy ligada a los Servidores WEB.
 
+## Características de los Servidores
+
+Caracteristicas Externas:
+Tarjeta Madre: Estas Depende si son para un servidor "todo en uno" o un servidor compartido por que hay tarjetas madre que pueden soportar un solo procesador potente de ultima generación o para multiples procesadores (4 CPU´s) en una sola tarjeta madre, de los fabricantes mas Comunes encontramos a: ASUS, MSI, GYGABYTE o las tarjetas madre que vienen hechas por los fabricantes de Procesadores.
+
+MB Servidor todo en uno.
+
+![](https://i.blogs.es/4175c7/gigabyte-x99-g1/450_1000.jpg)
+
+MD Servidor Compartido.
+
+![](https://www.noticias3d.com/imagenes/noticias/200811/image.php.jpg)
+
+Procesador: Se elegirá ya sea entre un Intel o un AMD, de un solo núcleo o núcleo doble etc. Normalmente para servidores se llegan a utilizar los Intel Xeon o los AMD Optreon que son los más comerciables. 
+
+
+Aunque si queremos lo más actual en tecnología podemos utilizar los Intel Core i7 7700K por el otro lado los AMD Ryzen 1700X, ambos procesadores tienen 8 núcleos físicos y 16 hilos. 
+
+
+Si queremos una inversión costosa podemos apostar por los futuros Intel Core i9 de 10 a 12 nucleos con 20 y 24 hilos respectivamente y los AMD Ryzen Threadripper 1900x con 16 nucleos y 32 hilos de trabajo.
