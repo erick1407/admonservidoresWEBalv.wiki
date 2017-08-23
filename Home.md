@@ -22,21 +22,23 @@ Existen dos Clasificaciones de Servidores:
 
 ## Características de los Servidores
 
-Caracteristicas Externas:
+* Caracteristicas Externas:
 Tarjeta Madre: Estas Depende si son para un servidor "todo en uno" o un servidor compartido por que hay tarjetas madre que pueden soportar un solo procesador potente de ultima generación o para multiples procesadores (4 CPU´s) en una sola tarjeta madre, de los fabricantes mas Comunes encontramos a: ASUS, MSI, GYGABYTE o las tarjetas madre que vienen hechas por los fabricantes de Procesadores.
 
 MB Servidor todo en uno.
-
 ![](https://i.blogs.es/4175c7/gigabyte-x99-g1/450_1000.jpg)
 
 MD Servidor Compartido.
-
 ![](https://www.noticias3d.com/imagenes/noticias/200811/image.php.jpg)
 
 Procesador: Se elegirá ya sea entre un Intel o un AMD, de un solo núcleo o núcleo doble etc. Normalmente para servidores se llegan a utilizar los Intel Xeon o los AMD Optreon que son los más comerciables. 
-
+![](http://cpuboss.com/compare-img/cpus/-9223372036854754683/-9223372036822994942)
 
 Aunque si queremos lo más actual en tecnología podemos utilizar los Intel Core i7 7700K por el otro lado los AMD Ryzen 1700X, ambos procesadores tienen 8 núcleos físicos y 16 hilos. 
+![](https://i.ytimg.com/vi/qDXn7CtoeHY/maxresdefault.jpg)
 
+Si queremos una inversión costosa podemos apostar por los futuros Intel Core i9 de 10 a 12 nucleos con 20 y 24 hilos respectivamente y los AMD Ryzen Threadripper 1900x con 16 nucleos y 32 hilos de trabajo. Generalmente los Procesadores AMD cuestan la mitad de un procesador de Intel.
+![](https://www.profesionalreview.com/wp-content/uploads/2017/08/AMD-Threadripper-vs-Intel-Core-i9.jpg)
 
-Si queremos una inversión costosa podemos apostar por los futuros Intel Core i9 de 10 a 12 nucleos con 20 y 24 hilos respectivamente y los AMD Ryzen Threadripper 1900x con 16 nucleos y 32 hilos de trabajo.
+![](http://o.aolcdn.com/hss/storage/midas/9a83458c45791604d144949ad1f05a06/205321566/Intel%2Bx%2Bseries%2Bfamily.jpg)
+![](https://images.techhive.com/images/article/2017/05/threadripper_1-100722918-orig.jpg)
