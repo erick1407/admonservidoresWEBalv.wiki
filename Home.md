@@ -63,6 +63,7 @@ Características Internas:
 • Mezclar y Acoplar: Cliente/Servidor es independiente de plataformas de equipos o de sistemas operativos. Se puede mezclar plataformas de clientes y servidores (Windows/Linux, Linux/Windows Server, etc.)
 
 Mac OS x
+
 Es un entorno operativo basado en Unix, desarrollado, comercializado y vendido por Apple Inc. Mac OS X es la décima versión del sistema operativo de Apple para computadoras Macintosh.
 
 Ventajas:
