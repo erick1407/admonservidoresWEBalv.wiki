@@ -4,6 +4,7 @@ Linux es uno de los sistemas operativos más robustos, estables y rápidos.Es au
 Linux es multitarea y multiusuario: Esta característica imprescindible está en Unix desde su concepción pero le llevó a Microsoft más de 20 años ofrecerlo en su sistema operativo de consumo
 
 Ventajas:
+
 •Es totalmente gratuito aunque posee versiones de paga, pero más baratas que la competencia de Microsoft
 
 •Un punto importante es la seguridad, los hackers, rara vez atacan al software de Linux.
@@ -13,8 +14,10 @@ Ventajas:
 •La constante actualización y nuevas versiones. Existen inactividades de distribuciones Linux.
 
 Desventajas:
+
 El origen técnico de Linux aún se percibe; antes de la puedas creerlo, estarás abriendo una terminal (Shell) en Linux y escribiendo comandos para actualizar o instalar paquetes.
-Instalar controladores de hardware resulta ser más complicado que en Windows.
+Instalar controladores de hardware resulta ser más complicado que en Windows
+
 
 Sistema Operativo Linux server 
 Linux cuenta con un estimado de 67 millones de usuarios en todo el mundo, de acuerdo a linuxcounter.net. Las versiones libres abundan, pero las empresas que adoptan Linux como parte de la infraestructura crítica general requieren más que el apoyo que una comunidad de voluntarios no remunerada, aunque entusiasta, pueden proporcionar.
@@ -22,6 +25,7 @@ Los cinco productos que probamos -SUSE Enterprise Server 11 Service Pack 2, Mand
 
 Sistema operativo Linux Server   
 Ventajas:
+
 •Muy rápidos, los servidores compila la misma interfaz del llamado, del sistema
 
 •Los servidores Linux pueden compartir un sistema de archivos común y no tienen que estar respaldados por imágenes
