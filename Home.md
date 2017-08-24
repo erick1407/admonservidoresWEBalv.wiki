@@ -43,6 +43,7 @@ Si queremos una inversión costosa podemos apostar por los futuros Intel Core i9
 ![](http://o.aolcdn.com/hss/storage/midas/9a83458c45791604d144949ad1f05a06/205321566/Intel%2Bx%2Bseries%2Bfamily.jpg)
 ![](https://images.techhive.com/images/article/2017/05/threadripper_1-100722918-orig.jpg)
 
+## Características Internas:
 • Recursos Compartidos: Un servidor puede servir a varios clientes al mismo tiempo y regular su acceso a los recursos.
 
 ![](https://nmatheus.files.wordpress.com/2012/01/internet2.jpg)
