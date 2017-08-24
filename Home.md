@@ -62,3 +62,24 @@ Características Internas:
 
 • Mezclar y Acoplar: Cliente/Servidor es independiente de plataformas de equipos o de sistemas operativos. Se puede mezclar plataformas de clientes y servidores (Windows/Linux, Linux/Windows Server, etc.)
 
+Mac OS x
+
+Ventajas.
+- compatibilidad al convertir periféricos a la Mac, el SO lo detecta automáticamente y puede tener uso sin ningún problema, no hay necesidad de instalar los drivers desde un cd.
+- la interfaz es intuitiva, puede hacer todo en muy pocos dias.
+- contiene hardware de ultima generacion.
+
+Desventajas:
+- las piezas del harware son muy costosas.
+-acceso restringido o los archivos del sistema para realizar modificaciones.
+
+Mac OS X Server
+
+Ventajas:
+- interfaz grafica del mercado es muy estable.
+
+Desventajas:
+- costoso aunque nos viene incluido en la maquina.
+- es mas complicado encontrar gente que lo pueda arreglar en caso de fallas.
+  
+
