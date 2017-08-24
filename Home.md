@@ -63,23 +63,34 @@ Características Internas:
 • Mezclar y Acoplar: Cliente/Servidor es independiente de plataformas de equipos o de sistemas operativos. Se puede mezclar plataformas de clientes y servidores (Windows/Linux, Linux/Windows Server, etc.)
 
 Mac OS x
+Es un entorno operativo basado en Unix, desarrollado, comercializado y vendido por Apple Inc. Mac OS X es la décima versión del sistema operativo de Apple para computadoras Macintosh.
 
-Ventajas.
-- compatibilidad al convertir periféricos a la Mac, el SO lo detecta automáticamente y puede tener uso sin ningún problema, no hay necesidad de instalar los drivers desde un cd.
-- la interfaz es intuitiva, puede hacer todo en muy pocos dias.
-- contiene hardware de ultima generacion.
+Ventajas:
+-La instalación y des-instalación de programas es muy sencilla, abres el archivo con extensión “dmg” copias el app a la carpeta dónde quieras, preferentemente aplicaciones y listo, para des-instalar solo borras el archivo app y listo.
+
+-Es mucho más barato que Windows y solo existe una versión, me refiero a que no tienes que andar eligiendo entre version premium, home basic, home premium etc.
+
+-Es menos vulnerable a virus y malware.
+
+-Todos los driver son dados por Apple, así que no habrá ningún problema de compatibilidad entre SO y hardware.
+Compatibilidad al convertir periféricos a la Mac, el SO lo detecta automáticamente y puede tener uso sin ningún problema, no hay necesidad de instalar los drivers desde un cd.
+
+-La interfaz es intuitiva, puede hacer todo en muy pocos dias.
+
+-Contiene hardware de ultima generacion.
 
 Desventajas:
-- las piezas del harware son muy costosas.
--acceso restringido o los archivos del sistema para realizar modificaciones.
+
+- Las piezas del harware son muy costosas.
+- Acceso restringido o los archivos del sistema para realizar modificaciones.
 
 Mac OS X Server
 
 Ventajas:
-- interfaz grafica del mercado es muy estable.
+- Interfaz grafica del mercado es muy estable.
 
 Desventajas:
-- costoso aunque nos viene incluido en la maquina.
-- es mas complicado encontrar gente que lo pueda arreglar en caso de fallas.
+- Costoso aunque nos viene incluido en la maquina.
+- Es mas complicado encontrar gente que lo pueda arreglar en caso de fallas.
   
 
