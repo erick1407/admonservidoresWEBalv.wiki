@@ -2,6 +2,7 @@
 ![](https://15a73bec-a-62cb3a1a-s-sites.googlegroups.com/site/14050007calidad/home/unidad-1/MapaConceptualServidores.jpg?attachauth=ANoY7cpkwOn6vjYIgpm0Luoku_tlRX4PSKQI086FEgAU9ZvIOq8_hwhNTNZLyy7mgQK5urmg18OkHmFVeOay1HaLTBVJKjry44hNimRwQYxbJU82Jxx5U8NTwx7MPA9b2hsp2Jm2WQa3gOKngDGJe0rnv1WQMOui2XUFAEaQZ86S6HbA4wGLK462ODIwm3IcVKAhp0Li7oTn7eI8PwSG55Q3nd_B0ibaXXzJshWU0b5xoIFp8z5pca8AyUrARlwvCKtJ9TknvvUz&attredirects=0) 
 ## ¿Qué es un servidor?
 Un servidor, es un ordenador o máquina informática que provee “servicio” a otras máquinas, ordenadores o personas llamadas clientes y que le suministran a estos, todo tipo de información que requieran.
+Un servidor, como la misma palabra indica, es un ordenador o máquina informática que está al “servicio” de otras máquinas, ordenadores o personas llamadas clientes y que le suministran a estos, todo tipo de información. A modo de ejemplo, imaginemos que estamos en nuestra casa, y tenemos una despensa.
 
 Existen dos Clasificaciones de Servidores:
 * Uso general: dedica todos sus recursos a atender todos los servicios de las solicitudes de los clientes si un servicio llega a fallar todos los demás también.
