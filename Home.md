@@ -44,7 +44,8 @@ Si queremos una inversión costosa podemos apostar por los futuros Intel Core i9
 ![](https://images.techhive.com/images/article/2017/05/threadripper_1-100722918-orig.jpg)
 
 • Recursos Compartidos: Un servidor puede servir a varios clientes al mismo tiempo y regular su acceso a los recursos.
-                      ![](https://nmatheus.files.wordpress.com/2012/01/internet2.jpg)
+
+![](https://nmatheus.files.wordpress.com/2012/01/internet2.jpg)
 
 • Centralización del control: los accesos, recursos y la integridad de los datos son controlados por el servidor de forma que un programa cliente defectuoso o no autorizado no pueda dañar el sistema. Esta centralización también facilita la tarea de poner al día datos u otros recursos.
 
