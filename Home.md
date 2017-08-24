@@ -42,3 +42,21 @@ Si queremos una inversión costosa podemos apostar por los futuros Intel Core i9
 
 ![](http://o.aolcdn.com/hss/storage/midas/9a83458c45791604d144949ad1f05a06/205321566/Intel%2Bx%2Bseries%2Bfamily.jpg)
 ![](https://images.techhive.com/images/article/2017/05/threadripper_1-100722918-orig.jpg)
+
+• Recursos Compartidos: Un servidor puede servir a varios clientes al mismo tiempo y regular su acceso a los recursos.
+                      ![](https://nmatheus.files.wordpress.com/2012/01/internet2.jpg)
+
+• Centralización del control: los accesos, recursos y la integridad de los datos son controlados por el servidor de forma que un programa cliente defectuoso o no autorizado no pueda dañar el sistema. Esta centralización también facilita la tarea de poner al día datos u otros recursos.
+
+• Escalabilidad: Se puede aumentar la capacidad de clientes y servidores por separado. Cualquier elemento puede ser aumentado (o mejorado) en cualquier momento, o se pueden añadir nuevos nodos a la red (clientes y/o servidores). 
+
+![](https://blog.dataprius.com/wp-content/uploads/2015/04/subir-cloud-computing.jpg)
+
+• Fácil mantenimiento: Al estar distribuidas las funciones y responsabilidades entre varios ordenadores independientes, es posible reemplazar, reparar, actualizar, o incluso trasladar un servidor, mientras que sus clientes no se verán afectados por ese cambio (o se afectarán mínimamente). Esta independencia de los cambios también se conoce como encapsulación.
+
+![](https://www.funcionalia.com/general/images/vps3.png)
+
+• Transparencia de Ubicación: Un servidor puede residir en la misma maquina del cliente o en otra, en la red. Cliente/Servidor oculta la ubicación del servidor. Un programa puede ser cliente, servidor, o las dos cosas.
+
+• Mezclar y Acoplar: Cliente/Servidor es independiente de plataformas de equipos o de sistemas operativos. Se puede mezclar plataformas de clientes y servidores (Windows/Linux, Linux/Windows Server, etc.)
+
