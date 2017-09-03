@@ -8,14 +8,15 @@ Posterior a eso nos pedirá que presionemos cualquier tecla para que entre a la 
 
 ![](https://15a73bec-a-62cb3a1a-s-sites.googlegroups.com/site/14050007calidad/home/unidad-1/1.jpg?attachauth=ANoY7corG0Ho7we6TkodhA1xgdwbqqfBRFV7Cc6IibBDr4-_FENp0k-pQbH79kW82-IQzIJGOdGJsB5Clde9kdnX-OmwLUuLzaQbQK6-_aru9OPCULcjqB4RKBtXANvU4ycpWgRHHWm0hy9IdiIkgtDtAUVyD-AO6fJtE_EA9PXCdFuUXxKUJpud_GiuSkBbNHW6ZKKdjmUe4q-fFSA97ERzvlq2XvNGejAiY95y-g6k7XG2d4nWhuo%3D&attredirects=0)
 
+En esta ventana eliges el idioma del sistema y después das next
 ![](https://15a73bec-a-62cb3a1a-s-sites.googlegroups.com/site/14050007calidad/home/unidad-1/2.jpg?attachauth=ANoY7cpiBIXRsia_tEhWEAlu76sFANX_OE2IsiKg5yJK-0kzMgybYBCtVKk3Yo9VMaWDvXsNH19_gBVrVX4eyGJ3UcNWsxsJJciNKcWHUD8T2ivKKT9zM8n6P13x-g8OkVIiZTVoNHUu9FgmgUeQ4HY3ncF9I3_uGKm-imF5cNEsxKHzmfm8Wv0UxmAJX6jaMq_LFXf4iaIlxzSzP7xfsmj8dYL6HdHhCD6v-GLENED0D8GKkZnKqyw%3D&attredirects=0)
-
+En la siguiente imagen damos en icono instalar ahora y seguimos con nuestra instalacion
 ![](https://15a73bec-a-62cb3a1a-s-sites.googlegroups.com/site/14050007calidad/home/unidad-1/3.jpg?attachauth=ANoY7cp-5PV832ECrnwSY07liv2ZOEB6rSVl5ZrFQLyQklLt8F1bQqGsse9LMJB70SJcrWJqgjHnfZjPmvw_5IsnsMDlD1W5zy2cD161EERAxEJKSlMoihagqWn0r7B8T9nMJst0eFSv6drEPIfd4D5MuuyvPxZw8oyAmHjjNFYbd1Esxc6ejjTkmV9TLxSeNmAWqtviUzp4hDdm4q0_KaPij6fy4EX_6TBeYGqQ_ZurR0iuvn_Yr40%3D&attredirects=0)
-
+Aquí nos sale que ya se esta instalando nuestro sistema
 ![](https://15a73bec-a-62cb3a1a-s-sites.googlegroups.com/site/14050007calidad/home/unidad-1/4.jpg?attachauth=ANoY7cosmy_3319R1K6Fr4uJzHLfEn3OWUMN3pphv11t2L5erYQsOi2IRlVzPxssymC33gFqWY373guC5b5dxd5Pv0_7ggwfmI8nmGv5IerafLNoVu03fp254jGvD1dnpSIjNbtngtgSyoO_6tCXPO-Eu0dHrVfz_2PebVeBYBtGBf8pjvnLktPJ7CqspvJeItryp0VfNqclExZ33AW8YHi9oU9A09csTd2lqTj8tB6mR7AggEMTTy8%3D&attredirects=0)
-
+Ahora agregamos nuestra licencia de windows server y damos next
 ![](https://15a73bec-a-62cb3a1a-s-sites.googlegroups.com/site/14050007calidad/home/unidad-1/5.jpg?attachauth=ANoY7coOQ7MUltKEAcvk_alkrlctiWN3couHZeAnF0kqiVSDK3PXop0ek7sZnWKXnzKsS_xZftztPDW9JIdBvnk2LCA20vJd7OY1pMW_5Ipe6rFds5LEYYB7qzGD2ejbOTLAak1psOxe3-Ep4IkoCk7PUoRYH8sTIPrjg3Fb7pMN3c4ur3tO_voSHpCRFnYbodaH5rwa35qYqQbqfiHwAaDObZSGi-zR6n9WM-bPUSEqYIpoGJtExH0%3D&attredirects=0)
-
+En esta nueva ventana vamos elegir la segunda opción como vemos en pantalla
 ![](https://15a73bec-a-62cb3a1a-s-sites.googlegroups.com/site/14050007calidad/home/unidad-1/6.jpg?attachauth=ANoY7coWJJCtCSsptSflRTKCNSoJV8C-ufRa8k6o8UcCxqMX7t2VS1B0FOypeypCKz4hZpd67M5hH8MAoGsymI8ljrkZRWWPIsFsCmZoX77l3XmyEXWIZUQj33CVqiJ1k_zOwxA-Zhq5Bu3ZAuXRW7zsnNmM52NtP7SX4aZb8BdBZFOZXatVPJkKiz4i4tsmyD02QDGuAZQZ5t7rvRnaR723CmjTzXdKGpCK-tKwn5gYyVrY1a35tXE%3D&attredirects=0)
 
 ![](https://15a73bec-a-62cb3a1a-s-sites.googlegroups.com/site/14050007calidad/home/unidad-1/7.jpg?attachauth=ANoY7cqG7K9j0-xPeX3Er24vQ78HcMK5B9d0eoQkzuZqrUk-FpfJWCj41TZeaUezdyi9b_EF5LWkbJhYe6G4dq2NmN3cqd5muP3b2QdvnysZq_fJoe6HXoDuBD-QekDLkKuvAgFE4aEhPF7-gqeTq1GRLZTsrgh8VuF-BOAi4GvPTaovjZuevcNFvig4UEUvYmZQZ5Mo0gGiQCtYY7PVP2xyQq0yYW7DCa8ZIxWfcugndbddztVMIAI%3D&attredirects=0)
