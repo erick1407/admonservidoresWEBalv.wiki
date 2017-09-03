@@ -23,22 +23,32 @@ Ahora agregamos nuestra licencia de windows server y damos next
 En esta nueva ventana vamos elegir la segunda opción como vemos en pantalla
 ![](https://15a73bec-a-62cb3a1a-s-sites.googlegroups.com/site/14050007calidad/home/unidad-1/6.jpg?attachauth=ANoY7coWJJCtCSsptSflRTKCNSoJV8C-ufRa8k6o8UcCxqMX7t2VS1B0FOypeypCKz4hZpd67M5hH8MAoGsymI8ljrkZRWWPIsFsCmZoX77l3XmyEXWIZUQj33CVqiJ1k_zOwxA-Zhq5Bu3ZAuXRW7zsnNmM52NtP7SX4aZb8BdBZFOZXatVPJkKiz4i4tsmyD02QDGuAZQZ5t7rvRnaR723CmjTzXdKGpCK-tKwn5gYyVrY1a35tXE%3D&attredirects=0)
 
+En esta pantalla aceptamos terminos de licencia.
 ![](https://15a73bec-a-62cb3a1a-s-sites.googlegroups.com/site/14050007calidad/home/unidad-1/7.jpg?attachauth=ANoY7cqG7K9j0-xPeX3Er24vQ78HcMK5B9d0eoQkzuZqrUk-FpfJWCj41TZeaUezdyi9b_EF5LWkbJhYe6G4dq2NmN3cqd5muP3b2QdvnysZq_fJoe6HXoDuBD-QekDLkKuvAgFE4aEhPF7-gqeTq1GRLZTsrgh8VuF-BOAi4GvPTaovjZuevcNFvig4UEUvYmZQZ5Mo0gGiQCtYY7PVP2xyQq0yYW7DCa8ZIxWfcugndbddztVMIAI%3D&attredirects=0)
 
+Aqui podemos escoger dos opciones la de solo actualizr una version anterios de Windows Server o podemos dar en instalacion personalizada para que se borre todo el contenido del disco duro y se inatale una version nueva. Pero no hay de que precuparse en caso de tener archivos en el Server, ya que se creada una carpeta Windows.old en el disco local y estaran la mayoria se nuestros archivos.
 ![](https://15a73bec-a-62cb3a1a-s-sites.googlegroups.com/site/14050007calidad/home/unidad-1/8.jpg?attachauth=ANoY7crG-fu61cF8N0N5xE9TXSgTJrXrHv-sGCZM8Dv-hqDElllmkLauowQXZM7_IS4lUyQ-8C5Pupc_umQQh-7pJ8yqpbly3EPElu0_RzX83-OBrU9WezgTyJsxTRCkxHra86YZ6Qnx6iEoPSuwvRLlsg0Aqz1ExoHiRtuKG2r9W7KFvnKpTxUalo0eLSYu3gRyYm-oe0kxJ_WnB3QY6k3ItUs6AJ2etbjjqJtngcV5MBEl6SUAXCU%3D&attredirects=0)
 
+Despues tendremos que escoger el Disco Duro donde vamos a instalar Windows Server.
 ![](https://15a73bec-a-62cb3a1a-s-sites.googlegroups.com/site/14050007calidad/home/unidad-1/9.jpg?attachauth=ANoY7cpqmz076E7BXMHskeS_4VBrzhi8t1yyPn8IKCsaRlsQ-xA6UYvf8kpA9tl7ubGAcnBIAaM07iY-ry9lCA0rz2_wPKKyV9VtfxIECSWVSBA56Tv_mjaWWn1Rz8JgHg0FRsKNCi_fdKaUFBTRJoMvY0BakSJCsOUFjZn_Cn8FJ5Q8hgbwrNOP1tldwQ881rU5Q4YIgwYeqDjHGmjBH87weSgA9_pj031oW0ReoDhLgaADN1QY22A%3D&attredirects=0)
 
+Una vez escogido el Disco Duro iniciara la instalacion de Windows Server.
 ![](https://15a73bec-a-62cb3a1a-s-sites.googlegroups.com/site/14050007calidad/home/unidad-1/10.jpg?attachauth=ANoY7colS5jbwapqPn8UpxKzAVriozkejVtShD7jgDi8sEPhyn9PsyvXwclu-ge-A8_sK-pQAjiIbMHNezk66meVoGa-GP93kosxqXiYEZiYVDUO1dNB1NXUUVTBo5SjTk4pALIt0qq7CXeEm0ZXjP3TcegDlbSXOfP4KOv9A7H0OefdbKyhqdjItIdqncOPuQ6sJ2IhCAVScJrwyz2eKZX6HKuxhtnGWufJE14WyPwsO_Sqx0w7UK4%3D&attredirects=0)
 
+Antes de que termine la instalacion aparacera un mensaje que dira que en sistema se va a reiniciar.
+Aqui hay dos formas una es que reinicie en el sistema operativo y otra es que inicie en la instalacion si ese es el caso solo debemos cancelar la instalacion y explusar de manera manual el Disco de instalacion o el USB dependiendo el caso.
 ![](https://15a73bec-a-62cb3a1a-s-sites.googlegroups.com/site/14050007calidad/home/unidad-1/11.jpg?attachauth=ANoY7cqykllm0Mdzic4vh2_rlXP6EKZQUffhdCYlto1jJeIkBuA8IVAGJMjp5LkgaD4XF3BXFyVpxDFXnJWdy_Y0CL-EO90nTbLUp4eMNtsCKNbkwp5UoX9MMRfM6PRMxFkZyLkAjE0d5CPU3ylKxrZBunxO3PvVwfe3giBfxVJ4fsBE0Ueq-0U2RrbIbjDHmhBN7w5jox4NJMD8TTUNZ-qQtutPbQXt1P7GF6F3kFAqKPiBiF1qVX0%3D&attredirects=0)
 
+Despues iniciara normalmente como se aprecia en la imagen de abajo.
 ![](https://15a73bec-a-62cb3a1a-s-sites.googlegroups.com/site/14050007calidad/home/unidad-1/12.jpg?attachauth=ANoY7cpUzgRI1CBMT6LhkJXfZSZkOmjOE2vwDMLgfC52F2lJ2YzFuA0lvGiJrvLxhyLW25ZkyloXw5BIZLhs3iPN2GGT9shkIVqR9h899-sD8G7C6uivNiK8HJ4QCjctDEwtAZlhVJRh1NGSEz_PjRn2RkRyEGunCUPztcNiLTwahh1jx91p3c_KE8v-5TALgkub_5LPhW-DOshKaUR3hGL_1T9vvIva88pMo9xjRLL-VVQDN2UpEqo%3D&attredirects=0)
 
+Y en esta pantalla nos pedira una contraseña para el usuario administrador.
 ![](https://15a73bec-a-62cb3a1a-s-sites.googlegroups.com/site/14050007calidad/home/unidad-1/13.jpg?attachauth=ANoY7crJz0M_-_BlKHexgwQLnv6lCAq4eTpDvYras2hLiolW2QNRPqxGuaw3sRPEVwHBEKp0UXifIwf7Q9g0m5tLpupVjO3JvAoI6WsKbXs6-8PbeQLc9S1uut9V1CBqQbKTnshsMTQsYYpdFMgLxhFH3_v3iwK0N5NPoDrKSEDcOAZfXy8nelb8BBgqRCmZvuprb5uOwsWtFwuBbrA4vFvhDh4IVRYq4wUb1MGdiBcCyg_iPFRGO8M%3D&attredirects=0)
 
+Finalizara la instalacion.
 ![](https://15a73bec-a-62cb3a1a-s-sites.googlegroups.com/site/14050007calidad/home/unidad-1/14.jpg?attachauth=ANoY7crQwaoeMk8QjazEHhiFqexGa49bObyso7LmeMPKqMMvSYgzJCVYBwBVEJY-_1N4VD1ukjh9w_7YFZo93Rl9uR74nR5W-OluHCC1MnzISA8aJKZnv_f2nPPsiXRET0Mon3bxpyImuvj1c6yNPzzd4yjIRqeV8Y9dG6fYKisPJ-Xjps_uJudh3yryW1Azl-BBPWg9xxN_IYmh5liHFgSV-3taA8fHtY9cP6UMASIv0ayf52YWpWs%3D&attredirects=0)
 
+Y por ultimo ya tendremos instalado nuestro Windows Server.
 ![](https://15a73bec-a-62cb3a1a-s-sites.googlegroups.com/site/14050007calidad/home/unidad-1/15.jpg?attachauth=ANoY7co5teicLsi2RWBnFwrTYW0JW9Gb5fbpyQLfuCbscqQ9WywVjeDyTZE5eZiV6bpT9D75TvXsLaCRjUXCXYyrV60mirk0r7lqCgJGJd_d-JvkQ7iAdn78JVlwQ2GHQ16wu71lPqSPCqCrczk19QDZdamWciQ38hCX5iEvJRRC09w7fN9vISj2p-FfO_9dA2Ro-VJ2ekKkiFjYQ0leir4Wb9T33Ol7G6s7r2W6GExZVW8llwKkjhE%3D&attredirects=0)
 
 ![](https://15a73bec-a-62cb3a1a-s-sites.googlegroups.com/site/14050007calidad/home/unidad-1/16.jpg?attachauth=ANoY7crT_OuCUpvqMXydv5cEqRvcwaLTfZr5k3ppDxtiC5PbBIqeyZwRNEZXQA_rx2cP8NTGj74PAC9dpFNPDhm04_hNlJU5DpjTihQiEBH9YUgAzXvynCPe4D3_XreWADvhwob1KuHU06TCYRcAUGpsLLeCmO4IEdULdusALe1ktXUcK84coyRjFQtQQc1sm3yjb56JPqyVRFE2rXshL-fqLIDHEbheGAIvUpnI0W9TXj2AeROajaM%3D&attredirects=0)
