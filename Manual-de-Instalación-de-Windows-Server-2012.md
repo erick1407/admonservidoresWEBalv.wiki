@@ -4,8 +4,14 @@ Bajar la imagen ISO del sistema operativo Windows Server 2012.
 Botear una memoria USB con el sistema descargado en el paso anterior un software recomendado es rufus.exe
 Apagar la computadora y posteriormente entrar a la BIOS de la misma.
 Cambiar el arranque de la maquina de Disco Duro a USB, presionar f10 para guardar los cambios y la maquina se reiniciara automáticamente.
-Posterior a eso nos pedirá que presionemos cualquier tecla para que entre a la USB, presionamos cualquier tecla y comenzara el asistente de con instalación. 
-
+Posterior a eso nos pedirá que presionemos cualquier tecla para que entre a la USB, presionamos cualquier tecla y comenzara el asistente de con instalación.
+Requisitos minimos de hardware: 
+- procesador:1,4 GHz de procesador X64
+- memoria RAM: 512 MB
+- espacio en disco: 33 GB
+- terapia fisica o virtual de DVD Drive
+- resolucion VGA adaptador 
+- acceso a internet para activacion de la licencia  
 ![](https://15a73bec-a-62cb3a1a-s-sites.googlegroups.com/site/14050007calidad/home/unidad-1/1.jpg?attachauth=ANoY7corG0Ho7we6TkodhA1xgdwbqqfBRFV7Cc6IibBDr4-_FENp0k-pQbH79kW82-IQzIJGOdGJsB5Clde9kdnX-OmwLUuLzaQbQK6-_aru9OPCULcjqB4RKBtXANvU4ycpWgRHHWm0hy9IdiIkgtDtAUVyD-AO6fJtE_EA9PXCdFuUXxKUJpud_GiuSkBbNHW6ZKKdjmUe4q-fFSA97ERzvlq2XvNGejAiY95y-g6k7XG2d4nWhuo%3D&attredirects=0)
 
 En esta ventana eliges el idioma del sistema y después das next
