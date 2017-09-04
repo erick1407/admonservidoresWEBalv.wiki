@@ -51,4 +51,5 @@ Finalizara la instalacion.
 Y por ultimo ya tendremos instalado nuestro Windows Server.
 ![](https://15a73bec-a-62cb3a1a-s-sites.googlegroups.com/site/14050007calidad/home/unidad-1/15.jpg?attachauth=ANoY7co5teicLsi2RWBnFwrTYW0JW9Gb5fbpyQLfuCbscqQ9WywVjeDyTZE5eZiV6bpT9D75TvXsLaCRjUXCXYyrV60mirk0r7lqCgJGJd_d-JvkQ7iAdn78JVlwQ2GHQ16wu71lPqSPCqCrczk19QDZdamWciQ38hCX5iEvJRRC09w7fN9vISj2p-FfO_9dA2Ro-VJ2ekKkiFjYQ0leir4Wb9T33Ol7G6s7r2W6GExZVW8llwKkjhE%3D&attredirects=0)
 
+Entraremos a nuestro pane de control y configuraremos nuestro administrador del servidor local
 ![](https://15a73bec-a-62cb3a1a-s-sites.googlegroups.com/site/14050007calidad/home/unidad-1/16.jpg?attachauth=ANoY7crT_OuCUpvqMXydv5cEqRvcwaLTfZr5k3ppDxtiC5PbBIqeyZwRNEZXQA_rx2cP8NTGj74PAC9dpFNPDhm04_hNlJU5DpjTihQiEBH9YUgAzXvynCPe4D3_XreWADvhwob1KuHU06TCYRcAUGpsLLeCmO4IEdULdusALe1ktXUcK84coyRjFQtQQc1sm3yjb56JPqyVRFE2rXshL-fqLIDHEbheGAIvUpnI0W9TXj2AeROajaM%3D&attredirects=0)
