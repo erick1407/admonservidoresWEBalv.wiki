@@ -1,13 +1,21 @@
+### 1.- Lo primero que se realiza es abrir el administrador de se servicios de Windows server 2012, posteriormente nos dirigimos a agregar roles y características y daremos clic.
+
 ![](https://44ef3bfc-a-62cb3a1a-s-sites.googlegroups.com/site/admiservidores/imagenesserver/Captura1.JPG?attachauth=ANoY7cqa-wb0vtUcv2l7GyRZD9hrItM6zPIwUMZ7U542kGjVtmYAkHQvtRafaYm6XppwD5krV6kpYdAEjHuj3yQ7fYlmh_YKq8YtXDlrk16e6Ep2zA7X4uew-2PmZRc790-umiXdEbjyh01634JBcBHEYXOmvbHYGVT5ozwBiT4CD-JgT5Dkq2kZ1LMii-hP98-z51uu_xGWyu0F8X1YTMmcPaVq9-jMzd7L4Du6aq-pffi5EKTGiDk%3D&attredirects=0)
 
+## 2.- Abrirá una ventana nueva la cual será el asistente para instalar las nuevas funciones deseadas. Clic en siguiente para continuar.
+
 ![](https://44ef3bfc-a-62cb3a1a-s-sites.googlegroups.com/site/admiservidores/imagenesserver/Captura2.JPG?attachauth=ANoY7crO-2hK-OMRuFF5XrXp5U9GnTC43JokoC1x99ac-qcBNbIjz490NOvevpmoIcClWGA3mtyb4U_ztY1eIV4r4AoH8Vv8XfN9i6KmoKCM6kB7jPC0FsSC5-V8quMpet7cMRgkkjU4q6xu1eA9NoNdRgMqIExs7Db67WzI_5mlwGBBw5LMWVSd_JNkUTqtPGVop893in5uSDYZAMA0gKaa04xqsqicQ_QQN72ww6dt4JrT3uADeDg%3D&attredirects=0)
+## 3.- Seleccionar instalación basada en características o roles. Clic en siguiente para continuar.
 
 ![](https://44ef3bfc-a-62cb3a1a-s-sites.googlegroups.com/site/admiservidores/imagenesserver/Captura3.JPG?attachauth=ANoY7cpxnBHpZw4g9Tc33JRl_8Hy3B1Rf0QspGS7b3R4po4DFua1t1HuH3HcG7nRKCc3P9Cyu9OOAdWcY3r7QnRCjZDDXeLnmOIh-mYM_3mGIm7SIv8Exon0n7NKrz3Dz8IhUG9IyK7BJauIz0WnJStxjhQX_Ou_LRm97F8QHy3el4JTkG8HOA73oTB1nUMA0DKp6C8cF7NBVkqTujLSD6RDt8oCNLk4yX-HVNt23cYG9vjP0q79zJk%3D&attredirects=0)
+## 4.- Seleccionar el servidor por default que viene que es el que estamos configurando verificar si la dirección ip es la misma que la del servidor.
 
 ![](https://44ef3bfc-a-62cb3a1a-s-sites.googlegroups.com/site/admiservidores/imagenesserver/Captura4.JPG?attachauth=ANoY7coSCCtgSluL0kjqtyDikZl4nacUPHT32kBM42lpIIoQNgwTlI54aVMx1Jw0OcehZ7rlBMDrU3edTG4qWW5H5gmPIP0TDQ8BITXoh1NLWW0WV7eopF8BH9UrU0JAE4IwIZOcCTWC2YxUbJbE597mAwrBB9lO-FOZ8WdpNzk2ksbE7iT8mzsuIZclrHmDHeEZdOGVmYm92KEB8C7sLs2DpfMxXBzQGX8UK7_2At4TBgbkyTH4icQ%3D&attredirects=0)
+5.- Buscar la opción de Servidor FTP y marcarla junto con las herramientas de extensibilidad de FTP. Dar clic en siguiente.
 
 ![](https://44ef3bfc-a-62cb3a1a-s-sites.googlegroups.com/site/admiservidores/imagenesserver/Captura5.JPG?attachauth=ANoY7cpTgqrsDbUC6lHuPMAeQLJRaekbGzeV-h1MgG76KqnB2KSco0PC5h9Xl55O8uvzhSZfQpI1hm_Vp0A6UsNrbyIkvdh_BpTkdbf-9AVRe4RybssMgwfdNQMG2GhBiFoR8bBqaaOBbdvndb08M0aM8oEJUZxUJ4dgBqHQnkv3ofA8uX5Jr5wibW1dbZ3JS_PQfoFvd5OMrac9A9sBR9vh56ydzajybFSuzMI2pv2mViWiF7OwLoY%3D&attredirects=0)
 
+## 6.- Comenzara la instalación de dicho Servidor mencionado en el punto anterior. Al terminar daremos clic en cerrar.
 ![](https://44ef3bfc-a-62cb3a1a-s-sites.googlegroups.com/site/admiservidores/imagenesserver/Captura6.JPG?attachauth=ANoY7cqk4n5OQe7f5lk04WpETROi5hBTieBykJ_E6pMzNM7ACcvh_PHbm0rrwvhCbKPNbIdCIh9yIBa2YIHnUTzhNZszrA-1K1d46p5RzFF0YkPVeHCCy-u0-bu5lkZQKOp01A207w440hTT3R6qH_9whBr4Ha4Xf4yNatrb_dO_C5MCne5ut5YuhI-axWvJSqY6HdjTlPQmVsbqggZKRJ7c_ggLUZsocKhxiOF6hBaiB_C6Ob16Eyc%3D&attredirects=0)
 
 ![](https://44ef3bfc-a-62cb3a1a-s-sites.googlegroups.com/site/admiservidores/imagenesserver/Captura7.JPG?attachauth=ANoY7covuuR5tqO9OoQCYSnR_OY2Yi3TWiDB5c5iRmuqE5CBqtGCKoD710TagstLvAIAQ-sNtKYlMVUpn6d4bD9sXAwSgfHobU55JeciC8PtmdAQlr2aGIE0mp7zduimu-8Ht6XN7tahqzFSPE2bP_iU_S7LThrxVRsQQfz9CoU-CvVBjzAxArCNP7Rq2_g9rSObNu6Q6eAOD-U8APkTuNkbtyFnI4pppt4V1gsyuIfZmgB__aNHUvk%3D&attredirects=0)
@@ -28,3 +36,4 @@
 
 ![](https://44ef3bfc-a-62cb3a1a-s-sites.googlegroups.com/site/admiservidores/imagenesserver/Captura16.JPG?attachauth=ANoY7coytZMizochbRbmQoTtvD1MMPczAPbCbAm8m0ZcJrOihs_SNvNevvzYUrdYl426LLFxle4F0rSSqJSt_lJ46wWcJNkqRSotopiHcbyiFxqDmV6rAOz03mDwDl7u_HRv7oQm6Z4H33A07ARTyVxqcUNiHEcVAeDf_i2fa5Kw1FC0KHLjPyeT3SWFCOrCe1AbwUFsd1gKigLSrEFfR57l16xxdwKruPsp6yI9047koChOBBu1WvI%3D&attredirects=0)
 
+![](https://44ef3bfc-a-62cb3a1a-s-sites.googlegroups.com/site/admiservidores/imagenesserver/Captura17.JPG?attachauth=ANoY7cqSyw1DmMN8SkITlOg478sz9TcX8D7GR5FTO_p4YDtLqtvmn93qGhriawWzJg3yjyM5jYBP5pUTu45sI0hM0VpjI9Y09xUnnto3D0rkwQf17IpQCtNIWYNY-AzRqIJDS8kD5x4z3C4bNMJKcUg67F3Aa54SI1DevH3hvmdArZaxNwbM_GK_dWAwKnGIo-v5HEVgpRZ7RCLxbxC8KaWviL9_daM5e2mR3RqeSbZ8enOn0WI10Go%3D&attredirects=0)
