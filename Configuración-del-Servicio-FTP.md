@@ -11,7 +11,7 @@
 ## 4.- Seleccionar el servidor por default que viene que es el que estamos configurando verificar si la dirección ip es la misma que la del servidor.
 
 ![](https://44ef3bfc-a-62cb3a1a-s-sites.googlegroups.com/site/admiservidores/imagenesserver/Captura4.JPG?attachauth=ANoY7coSCCtgSluL0kjqtyDikZl4nacUPHT32kBM42lpIIoQNgwTlI54aVMx1Jw0OcehZ7rlBMDrU3edTG4qWW5H5gmPIP0TDQ8BITXoh1NLWW0WV7eopF8BH9UrU0JAE4IwIZOcCTWC2YxUbJbE597mAwrBB9lO-FOZ8WdpNzk2ksbE7iT8mzsuIZclrHmDHeEZdOGVmYm92KEB8C7sLs2DpfMxXBzQGX8UK7_2At4TBgbkyTH4icQ%3D&attredirects=0)
-5.- Buscar la opción de Servidor FTP y marcarla junto con las herramientas de extensibilidad de FTP. Dar clic en siguiente.
+## 5.- Buscar la opción de Servidor FTP y marcarla junto con las herramientas de extensibilidad de FTP. Dar clic en siguiente.
 
 ![](https://44ef3bfc-a-62cb3a1a-s-sites.googlegroups.com/site/admiservidores/imagenesserver/Captura5.JPG?attachauth=ANoY7cpTgqrsDbUC6lHuPMAeQLJRaekbGzeV-h1MgG76KqnB2KSco0PC5h9Xl55O8uvzhSZfQpI1hm_Vp0A6UsNrbyIkvdh_BpTkdbf-9AVRe4RybssMgwfdNQMG2GhBiFoR8bBqaaOBbdvndb08M0aM8oEJUZxUJ4dgBqHQnkv3ofA8uX5Jr5wibW1dbZ3JS_PQfoFvd5OMrac9A9sBR9vh56ydzajybFSuzMI2pv2mViWiF7OwLoY%3D&attredirects=0)
 
