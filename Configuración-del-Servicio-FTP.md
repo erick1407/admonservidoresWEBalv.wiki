@@ -27,7 +27,7 @@
 ## 9.- Continuando con la configurarción seleccionamos nuestro servidor y expandimos su contenido, Deberá aparecer una carpeta llamada Sitos, vamos a dar clic derecho sobre ella y seleccionamos la opción de "Agregar Sitio FTP".
 ![](https://44ef3bfc-a-62cb3a1a-s-sites.googlegroups.com/site/admiservidores/imagenesserver/Captura9.JPG?attachauth=ANoY7crCXypW9xsw74CT2GRf2Viw17AHPJGfX_mqE0IBxhJ4K0OaNWLTS4TAHOYaCXtHeQ15Yza--1MWkbSXnE2KVEAN-ZAekv-FhYXYvcwdTfjH7isRSFVXZZ5gpaqR4Piu_iod-VPBfcy3xmYKOHs_xAOiEia61lghB7rS4W_seyj5ukEdMFLPnvhNZCE4mXBtnLM0dYBvFlEs1DhIQfVV654uDKwZsXwxkqKh41NOcvQF8p0ylpo%3D&attredirects=0)
 
-## Abrira una bentana como esta.
+## Abrirá una ventana como esta.
 ![](https://44ef3bfc-a-62cb3a1a-s-sites.googlegroups.com/site/admiservidores/imagenesserver/Captura10.JPG?attachauth=ANoY7coXqH0Uyw4cS3wApZiToDdBGi3HH9rP1ZNXnpvm8PkwKMt7jLZXxA3KsRIALOxEChkqN1dryC1_qyuK0aSz2KbOwvQvdePoRkjwyzr9nyObaoLOPsXd4heNhyxr1IZVtYy2i-Q2wNITL-z8gXnLbIAEeYRPROvuqzWT2_TTgSC5iZ5eYRBVQWM1GqOUIoAs0MnTLHgOKz-G2QcBaDhtp4itIYoj7Pp2lhJmw1Fq-ybpONbM2h4%3D&attredirects=0)
 
 ## 10.- Aqui vamos a poner un nombre a nuestro Servidor FTP y vamos a especificar la Ruta Fisica donde se va a lojar para ello selecionamos la carpeta que creamos anteriormente
@@ -39,8 +39,10 @@
 ## 12.- Esta ventana es sobre la Autenticacion de los usuarios marcamos como de muestra en la ventana de abajo.
 ![](https://44ef3bfc-a-62cb3a1a-s-sites.googlegroups.com/site/admiservidores/imagenesserver/Captura13.JPG?attachauth=ANoY7cqX_7cl9T_tkNdhp8TLvQ0Y_odQHFQk5ZlDN2Hj9FdfEfQcAsMWLDGlrqRvYyT6Rofqxo_BF0hyaC-0FtqhC6VIpbq0n6lGFs6lW4jCqtPQDpk7xJcYBkBTwTl_6vhKMtXDOus-C3_W-EU7vTTZe2DLXsXrWSQmw59wTY3Hur_wLt2YQu6L6lkbHTuFwlbT6O-2dgFmnyztUYCxFH9n_VTq0ZPS3W_6uHp0HxWWxhlYRPWnsmo%3D&attredirects=0)
 
+## 13.- Después de esto ya aparecerá nuestro sitio que acabamos de crear.
 ![](https://44ef3bfc-a-62cb3a1a-s-sites.googlegroups.com/site/admiservidores/imagenesserver/Captura14.JPG?attachauth=ANoY7cok4vcTIp1bNGmg5RzkJE6unbn1qhLXEzIffzx9b92tEqjCQKGX_K8jVVfuAe7H5Ks1J7NXsVOWHFaBRZ1heEvvqy-S56x3MRX3N1Difaz5RJF2SZq_BSIrCkA9T4fHxg6Spy0F8cxbKsPdlho04z9ptJ7Ke_JpDqU9lJfp-u-GhK28PB3YFvPhy5sD47EvSrMKfKTPMCnujZbOffdNcHroDUrIhUuxAVpHgGUv3TQEr3HtOI4%3D&attredirects=0)
 
+## Ahora una prueba de que esta funcionando nuestro Servidor FTP
 ![](https://44ef3bfc-a-62cb3a1a-s-sites.googlegroups.com/site/admiservidores/imagenesserver/Captura16.JPG?attachauth=ANoY7coytZMizochbRbmQoTtvD1MMPczAPbCbAm8m0ZcJrOihs_SNvNevvzYUrdYl426LLFxle4F0rSSqJSt_lJ46wWcJNkqRSotopiHcbyiFxqDmV6rAOz03mDwDl7u_HRv7oQm6Z4H33A07ARTyVxqcUNiHEcVAeDf_i2fa5Kw1FC0KHLjPyeT3SWFCOrCe1AbwUFsd1gKigLSrEFfR57l16xxdwKruPsp6yI9047koChOBBu1WvI%3D&attredirects=0)
 
 ![](https://44ef3bfc-a-62cb3a1a-s-sites.googlegroups.com/site/admiservidores/imagenesserver/Captura17.JPG?attachauth=ANoY7cqSyw1DmMN8SkITlOg478sz9TcX8D7GR5FTO_p4YDtLqtvmn93qGhriawWzJg3yjyM5jYBP5pUTu45sI0hM0VpjI9Y09xUnnto3D0rkwQf17IpQCtNIWYNY-AzRqIJDS8kD5x4z3C4bNMJKcUg67F3Aa54SI1DevH3hvmdArZaxNwbM_GK_dWAwKnGIo-v5HEVgpRZ7RCLxbxC8KaWviL9_daM5e2mR3RqeSbZ8enOn0WI10Go%3D&attredirects=0)
