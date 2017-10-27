@@ -18,18 +18,25 @@
 ## 6.- Comenzara la instalación de dicho Servidor mencionado en el punto anterior. Al terminar daremos clic en cerrar.
 ![](https://44ef3bfc-a-62cb3a1a-s-sites.googlegroups.com/site/admiservidores/imagenesserver/Captura6.JPG?attachauth=ANoY7cqk4n5OQe7f5lk04WpETROi5hBTieBykJ_E6pMzNM7ACcvh_PHbm0rrwvhCbKPNbIdCIh9yIBa2YIHnUTzhNZszrA-1K1d46p5RzFF0YkPVeHCCy-u0-bu5lkZQKOp01A207w440hTT3R6qH_9whBr4Ha4Xf4yNatrb_dO_C5MCne5ut5YuhI-axWvJSqY6HdjTlPQmVsbqggZKRJ7c_ggLUZsocKhxiOF6hBaiB_C6Ob16Eyc%3D&attredirects=0)
 
+## 7.- Al finalizar la instalación de las características del servidor FTPn nos vamos a dirigir a la opcion de ISS, seleccionamos el servidor que acabamos de crear  al cual vamos a dar clic derecho y seleccionar la opcion de "Admisntrador de Internet Informcion Services (ISS)" y nos abrira una ventana como la que se muestra abajo.
 ![](https://44ef3bfc-a-62cb3a1a-s-sites.googlegroups.com/site/admiservidores/imagenesserver/Captura7.JPG?attachauth=ANoY7covuuR5tqO9OoQCYSnR_OY2Yi3TWiDB5c5iRmuqE5CBqtGCKoD710TagstLvAIAQ-sNtKYlMVUpn6d4bD9sXAwSgfHobU55JeciC8PtmdAQlr2aGIE0mp7zduimu-8Ht6XN7tahqzFSPE2bP_iU_S7LThrxVRsQQfz9CoU-CvVBjzAxArCNP7Rq2_g9rSObNu6Q6eAOD-U8APkTuNkbtyFnI4pppt4V1gsyuIfZmgB__aNHUvk%3D&attredirects=0)
 
+## 8.- Despues de eso abrimos el Explorador de archivos y abrimos el Disco local del equipo y dentro de el vamos a crear una carpeta llamada "FTP", despues de eso podemos cerrar el Explorador de Archivos.
 ![](https://44ef3bfc-a-62cb3a1a-s-sites.googlegroups.com/site/admiservidores/imagenesserver/Captura8.JPG?attachauth=ANoY7cqSVw9YveF0EeiHy-pLrB0E3QyKmkLxNsxZ0Y7Zs0Af3Vld9OlC064gdG2K6ECPXeRSLFR7VC5nHqFlYH9f_uNwwmLmF7xGyszsQ9dbYVEryZwenSoboywvrHHHppgqOsj_m7-6T-h2jcFvVmJRm_wcXPK4BBwaeKg8GhkxcEppxHnPREtX_-zAY4xqQPwkBrzeuDwNQ6yzc942SXgD9X7BxmDwFIWAicXrM6nuJGG0jM-ojG4%3D&attredirects=0)
 
+## 9.- Continuando con la configurarción seleccionamos nuestro servidor y expandimos su contenido, Deberá aparecer una carpeta llamada Sitos, vamos a dar clic derecho sobre ella y seleccionamos la opción de "Agregar Sitio FTP".
 ![](https://44ef3bfc-a-62cb3a1a-s-sites.googlegroups.com/site/admiservidores/imagenesserver/Captura9.JPG?attachauth=ANoY7crCXypW9xsw74CT2GRf2Viw17AHPJGfX_mqE0IBxhJ4K0OaNWLTS4TAHOYaCXtHeQ15Yza--1MWkbSXnE2KVEAN-ZAekv-FhYXYvcwdTfjH7isRSFVXZZ5gpaqR4Piu_iod-VPBfcy3xmYKOHs_xAOiEia61lghB7rS4W_seyj5ukEdMFLPnvhNZCE4mXBtnLM0dYBvFlEs1DhIQfVV654uDKwZsXwxkqKh41NOcvQF8p0ylpo%3D&attredirects=0)
 
+## Abrira una bentana como esta.
 ![](https://44ef3bfc-a-62cb3a1a-s-sites.googlegroups.com/site/admiservidores/imagenesserver/Captura10.JPG?attachauth=ANoY7coXqH0Uyw4cS3wApZiToDdBGi3HH9rP1ZNXnpvm8PkwKMt7jLZXxA3KsRIALOxEChkqN1dryC1_qyuK0aSz2KbOwvQvdePoRkjwyzr9nyObaoLOPsXd4heNhyxr1IZVtYy2i-Q2wNITL-z8gXnLbIAEeYRPROvuqzWT2_TTgSC5iZ5eYRBVQWM1GqOUIoAs0MnTLHgOKz-G2QcBaDhtp4itIYoj7Pp2lhJmw1Fq-ybpONbM2h4%3D&attredirects=0)
 
+## 10.- Aqui vamos a poner un nombre a nuestro Servidor FTP y vamos a especificar la Ruta Fisica donde se va a lojar para ello selecionamos la carpeta que creamos anteriormente
 ![](https://44ef3bfc-a-62cb3a1a-s-sites.googlegroups.com/site/admiservidores/imagenesserver/Captura11.JPG?attachauth=ANoY7cpV_nSUTrQkazAGFOQS1_gz8cjEyWMMbN5p9rJ4njqFE7obidta2a8P5KTA52ncBZHqJ8mtSmuQ5KmbrzbdJEbH4RNYoOzY4WMm8-r3a__tNWbokV_Ilwy79UicER-wrt4Kiwrw4OZ7PA9el6E9wAgN1VMX4NPI8B5Ay-eOOBDkcoO3fgKv0yaE7lTeacoSAPfCVeKafcvvSmRvEqHPN4iX6GLE3tRUIXoXQ_6XmKP3q_EbAj8%3D&attredirects=0)
 
+## 11.- Despues de eso vamos a Colocar la "IP de nuestro Servidor la cual es donde se va a Conectar el Cliente" y tambien Colocamos el "Puerto donde el servidor va estar a la Escucha". Dejamos marcado la opcion de "Inicio Sitio FTP Automaticamente" y la opcion del Cetificado "Sin SSL" y damos clic en siguiente.
 ![](https://44ef3bfc-a-62cb3a1a-s-sites.googlegroups.com/site/admiservidores/imagenesserver/Captura12.JPG?attachauth=ANoY7crgpRlk7zN7LZEkIwWNLC9vOFhpm-8Dgn9psKHvB94TkqGkGAhF94IUcO4lpZ6-75CRYn_5pqcJskv6E3RamVgvPo_pI8wIaN31LG71uwX7rs2rQoObeBJNB8zvLpUbedW5T1rbwTy4dK4-xC_uw4wRlcD0O76x9w0G-hHfqP_tsRJ20OB77RZNfESiNGtU9fRhN2ujT6KiQPO9dP-od7XUAyt6vWjYYTEbo1-o3F15YxWYkbc%3D&attredirects=0)
 
+## 12.- Esta ventana es sobre la Autenticacion de los usuarios marcamos como de muestra en la ventana de abajo.
 ![](https://44ef3bfc-a-62cb3a1a-s-sites.googlegroups.com/site/admiservidores/imagenesserver/Captura13.JPG?attachauth=ANoY7cqX_7cl9T_tkNdhp8TLvQ0Y_odQHFQk5ZlDN2Hj9FdfEfQcAsMWLDGlrqRvYyT6Rofqxo_BF0hyaC-0FtqhC6VIpbq0n6lGFs6lW4jCqtPQDpk7xJcYBkBTwTl_6vhKMtXDOus-C3_W-EU7vTTZe2DLXsXrWSQmw59wTY3Hur_wLt2YQu6L6lkbHTuFwlbT6O-2dgFmnyztUYCxFH9n_VTq0ZPS3W_6uHp0HxWWxhlYRPWnsmo%3D&attredirects=0)
 
 ![](https://44ef3bfc-a-62cb3a1a-s-sites.googlegroups.com/site/admiservidores/imagenesserver/Captura14.JPG?attachauth=ANoY7cok4vcTIp1bNGmg5RzkJE6unbn1qhLXEzIffzx9b92tEqjCQKGX_K8jVVfuAe7H5Ks1J7NXsVOWHFaBRZ1heEvvqy-S56x3MRX3N1Difaz5RJF2SZq_BSIrCkA9T4fHxg6Spy0F8cxbKsPdlho04z9ptJ7Ke_JpDqU9lJfp-u-GhK28PB3YFvPhy5sD47EvSrMKfKTPMCnujZbOffdNcHroDUrIhUuxAVpHgGUv3TQEr3HtOI4%3D&attredirects=0)
