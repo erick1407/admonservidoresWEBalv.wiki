@@ -45,4 +45,5 @@
 ## Ahora una prueba de que esta funcionando nuestro Servidor FTP
 ![](https://44ef3bfc-a-62cb3a1a-s-sites.googlegroups.com/site/admiservidores/imagenesserver/Captura16.JPG?attachauth=ANoY7coytZMizochbRbmQoTtvD1MMPczAPbCbAm8m0ZcJrOihs_SNvNevvzYUrdYl426LLFxle4F0rSSqJSt_lJ46wWcJNkqRSotopiHcbyiFxqDmV6rAOz03mDwDl7u_HRv7oQm6Z4H33A07ARTyVxqcUNiHEcVAeDf_i2fa5Kw1FC0KHLjPyeT3SWFCOrCe1AbwUFsd1gKigLSrEFfR57l16xxdwKruPsp6yI9047koChOBBu1WvI%3D&attredirects=0)
 
+## vemos el documento ya modificado 
 ![](https://44ef3bfc-a-62cb3a1a-s-sites.googlegroups.com/site/admiservidores/imagenesserver/Captura17.JPG?attachauth=ANoY7cqSyw1DmMN8SkITlOg478sz9TcX8D7GR5FTO_p4YDtLqtvmn93qGhriawWzJg3yjyM5jYBP5pUTu45sI0hM0VpjI9Y09xUnnto3D0rkwQf17IpQCtNIWYNY-AzRqIJDS8kD5x4z3C4bNMJKcUg67F3Aa54SI1DevH3hvmdArZaxNwbM_GK_dWAwKnGIo-v5HEVgpRZ7RCLxbxC8KaWviL9_daM5e2mR3RqeSbZ8enOn0WI10Go%3D&attredirects=0)
